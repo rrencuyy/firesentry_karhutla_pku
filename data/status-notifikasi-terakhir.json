@@ -4,108 +4,108 @@
     "suhu": 24,
     "kelembapan": 98,
     "hotspot": 0,
-    "waktuCek": "2026-12-20T19:04:07.116Z"
+    "waktuCek": "2026-12-20T22:57:42.540Z"
   },
   "Tenayan Raya": {
     "risiko": "Rendah",
     "suhu": 24,
     "kelembapan": 98,
     "hotspot": 0,
-    "waktuCek": "2026-12-20T19:04:07.116Z"
+    "waktuCek": "2026-12-20T22:57:42.540Z"
   },
   "Rumbai": {
     "risiko": "Rendah",
     "suhu": 24,
     "kelembapan": 98,
     "hotspot": 0,
-    "waktuCek": "2026-12-20T19:04:07.116Z"
+    "waktuCek": "2026-12-20T22:57:42.540Z"
   },
   "Rumbai Barat": {
     "risiko": "Rendah",
     "suhu": 24,
-    "kelembapan": 98,
+    "kelembapan": 99,
     "hotspot": 0,
-    "waktuCek": "2026-12-20T19:04:07.116Z"
+    "waktuCek": "2026-12-20T22:57:42.540Z"
   },
   "Rumbai Timur": {
     "risiko": "Rendah",
     "suhu": 24,
     "kelembapan": 98,
     "hotspot": 0,
-    "waktuCek": "2026-12-20T19:04:07.116Z"
+    "waktuCek": "2026-12-20T22:57:42.540Z"
   },
   "Kulim": {
     "risiko": "Rendah",
     "suhu": 24,
     "kelembapan": 98,
     "hotspot": 0,
-    "waktuCek": "2026-12-20T19:04:07.116Z"
+    "waktuCek": "2026-12-20T22:57:42.540Z"
   },
   "Bukit Raya": {
     "risiko": "Rendah",
     "suhu": 24,
     "kelembapan": 98,
     "hotspot": 0,
-    "waktuCek": "2026-12-20T19:04:07.116Z"
+    "waktuCek": "2026-12-20T22:57:42.540Z"
   },
   "Marpoyan Damai": {
     "risiko": "Rendah",
     "suhu": 24,
     "kelembapan": 98,
     "hotspot": 0,
-    "waktuCek": "2026-12-20T19:04:07.116Z"
+    "waktuCek": "2026-12-20T22:57:42.540Z"
   },
   "Payung Sekaki": {
     "risiko": "Rendah",
     "suhu": 24,
     "kelembapan": 98,
     "hotspot": 0,
-    "waktuCek": "2026-12-20T19:04:07.116Z"
+    "waktuCek": "2026-12-20T22:57:42.540Z"
   },
   "Tuah Madani": {
     "risiko": "Rendah",
     "suhu": 24,
     "kelembapan": 98,
     "hotspot": 0,
-    "waktuCek": "2026-12-20T19:04:07.116Z"
+    "waktuCek": "2026-12-20T22:57:42.540Z"
   },
   "Binawidya": {
     "risiko": "Rendah",
     "suhu": 24,
     "kelembapan": 98,
     "hotspot": 0,
-    "waktuCek": "2026-12-20T19:04:07.116Z"
+    "waktuCek": "2026-12-20T22:57:42.540Z"
   },
   "Sukajadi": {
     "risiko": "Rendah",
     "suhu": 24,
     "kelembapan": 98,
     "hotspot": 0,
-    "waktuCek": "2026-12-20T19:04:07.116Z"
+    "waktuCek": "2026-12-20T22:57:42.540Z"
   },
   "Sail": {
     "risiko": "Rendah",
     "suhu": 24,
     "kelembapan": 98,
     "hotspot": 0,
-    "waktuCek": "2026-12-20T19:04:07.116Z"
+    "waktuCek": "2026-12-20T22:57:42.540Z"
   },
   "Lima Puluh": {
     "risiko": "Rendah",
     "suhu": 24,
     "kelembapan": 98,
     "hotspot": 0,
-    "waktuCek": "2026-12-20T19:04:07.116Z"
+    "waktuCek": "2026-12-20T22:57:42.540Z"
   },
   "Senapelan": {
     "risiko": "Rendah",
     "suhu": 24,
     "kelembapan": 98,
     "hotspot": 0,
-    "waktuCek": "2026-12-20T19:04:07.116Z"
+    "waktuCek": "2026-12-20T22:57:42.540Z"
   },
   "_meta": {
-    "diperbaruiPada": "2026-12-20T19:04:07.116Z",
+    "diperbaruiPada": "2026-12-20T22:57:42.540Z",
     "sumber": "GitHub Actions terjadwal (BMKG + NASA FIRMS)",
     "kecamatanGagal": []
   }
